@@ -1,0 +1,26 @@
+# Advanced AI Insider Threat SOC - Backend
+# Unpinned where possible so pip uses pre-built wheels (avoids Rust/C compiler on Windows).
+fastapi
+uvicorn[standard]
+python-multipart
+python-jose[cryptography]
+bcrypt
+pydantic
+pydantic-settings
+
+# Async & WebSocket
+websockets
+aiofiles
+
+# DB / State (lightweight)
+redis
+httpx
+
+# AI inference
+torch
+numpy
+scikit-learn
+
+# Utils
+python-dotenv
+structlog

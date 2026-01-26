@@ -1,0 +1,7 @@
+# Deep Learning Models - Insider Threat Detection
+# Use unpinned versions so pip installs pre-built wheels (avoids C compiler on Windows).
+torch
+numpy
+scikit-learn
+pandas
+python-dotenv
